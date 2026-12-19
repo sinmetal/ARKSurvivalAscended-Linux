@@ -1,3 +1,9 @@
+## 2026-12-19
+
+### Added
+
+* Add Dragontopia map to default list
+
 ## 2026-07-04
 
 ### Changed

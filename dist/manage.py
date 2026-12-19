@@ -204,6 +204,7 @@ class GameApp(SteamApp):
 			'ark-valguero': ('Valguero_WP', []),
 			'ark-lostcolony': ('LostColony_WP', []),
 			'ark-genesis': ('Genesis_WP', []),
+			'ark-dragontopia': ('Dragontopia_WP', []),
 		}
 
 		for service_name in maps.keys():
